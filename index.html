@@ -186,7 +186,8 @@
         <div class="container">
             <h2 class="section-title">Контакты</h2>
             <div class="contact-inner">
-                <form class="contact-form">
+                <div class="contact-form" role="group" aria-label="Демонстрационная форма">
+                    <p>Демонстрация формы. Данные не отправляются.</p>
                     <div class="form-group">
                         <label for="name" class="form-label">Имя</label>
                         <input type="text" id="name" class="form-input" required>
@@ -199,26 +200,26 @@
                         <label for="message" class="form-label">Сообщение</label>
                         <textarea id="message" class="form-textarea" required></textarea>
                     </div>
-                    <button type="submit" class="btn">Отправить сообщение</button>
-                </form>
+                    <button type="button" class="btn" disabled>Отправка недоступна (демо)</button>
+                </div>
                 <div class="contact-info">
                     <div class="contact-item">
                         <div class="contact-icon">
                             <i class="fas fa-phone"></i>
                         </div>
-                        <span>+7 (999) 123-45-67</span>
+                        <span>Телефон не указан (демо)</span>
                     </div>
                     <div class="contact-item">
                         <div class="contact-icon">
                             <i class="fas fa-envelope"></i>
                         </div>
-                        <span>foto@foto.com</span>
+                        <span>foto@photographer.example</span>
                     </div>
                     <div class="contact-item">
                         <div class="contact-icon">
                             <i class="fas fa-map-marker-alt"></i>
                         </div>
-                        <span>Москва, ул. Фотографов, 15</span>
+                        <span>Адрес не указан (демо)</span>
                     </div>
                     <div class="contact-item">
                         <div class="contact-icon">
@@ -240,19 +241,19 @@
                     <p class="footer-text">Профессиональный фотограф с многолетним опытом. Специализируюсь на свадебной, портретной и предметной фотографии.</p>
                     <ul class="social-list">
                         <li class="social-item">
-                            <a href="https://instagram.com/photographer_demo" class="social-link" target="_blank" rel="noopener">
+                            <span class="social-link" aria-label="Социальная сеть не подключена">
                                 <i class="fab fa-instagram"></i>
-                            </a>
+                            </span>
                         </li>
                         <li class="social-item">
-                            <a href="https://vk.com/photographer_demo" class="social-link" target="_blank" rel="noopener">
+                            <span class="social-link" aria-label="Социальная сеть не подключена">
                                 <i class="fab fa-vk"></i>
-                            </a>
+                            </span>
                         </li>
                         <li class="social-item">
-                            <a href="https://t.me/photographer_demo" class="social-link" target="_blank" rel="noopener">
+                            <span class="social-link" aria-label="Социальная сеть не подключена">
                                 <i class="fab fa-telegram"></i>
-                            </a>
+                            </span>
                         </li>
                     </ul>
                 </div>
